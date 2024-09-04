@@ -9,3 +9,4 @@
 | 7  | 방문기록 수정                                   | PUT    | /maps/history/{record_id}          | 지도전체조회 -> 기록  → 수정                       |
 | 8  | 방문기록 삭제                                  | DELETE   | /maps/history/{record_id}                      | 지도전체조회 -> 기록  → 삭제                                        |
 | 9  | 마이페이지                      | GET    | /mypages        | 지도전체조회 -> 마이페이지                                                    |
+| 10 | 회원탈퇴                      | DELETE    | /withdraw        | 지도전체조회 -> 마이페이지 -> 회원탈퇴                                                    |
